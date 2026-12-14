@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "spegel",
+      "kind": "text",
+      "format": "Skolberättelse",
+      "title": "Spegel, spegel på väggen där",
+      "credit": "Håkan Karlsson",
+      "publication": "Berätta om skolan · webbvolym II, s. 674–677",
+      "topics": [
+        "i-klassrummet",
+        "studiekompis",
+        "likvardighet"
+      ],
+      "roles": [
+        "larare",
+        "skolledare"
+      ],
+      "descriptionAttribution": "Redaktionell presentation",
+      "source": "https://berattaomskolan.com/wp-content/uploads/2026/02/Skolan_vol_ii_final-v3.pdf#page=690",
+      "sourceLabel": "Läs originalet i webbvolym II",
+      "quotation": "Den ställde motfrågor. Den krävde eftertanke.",
+      "status": "original",
+      "description": "AI har förändrat vad en elev kan få hjälp med. Men vad händer när den inte ger några snabba svar? En skolberättelse om AINO, motfrågor och vad det innebär att behöva tänka själv."
+    },
+    {
+      "id": "klassfraga",
+      "kind": "text",
+      "format": "Debatt",
+      "title": "Har AI redan blivit en klassfråga?",
+      "credit": "Håkan Karlsson",
+      "publication": "Vi Lärare · 2023",
+      "topics": [
+        "likvardighet"
+      ],
+      "roles": [
+        "larare",
+        "skolledare"
+      ],
+      "descriptionAttribution": "Redaktionell presentation",
+      "source": "https://www.vilarare.se/nyheter/vi-larare-debatt/har-ai-redan-blivit-en-klassfraga/",
+      "sourceLabel": "Läs originalet i Vi Lärare",
+      "status": "original",
+      "description": "När tillgång till AI och stöd för att använda den ser olika ut uppstår en likvärdighetsfråga. Debattartikeln tar upp skolans roll i att minska den skillnaden."
+    },
+    {
+      "id": "ai-matte",
+      "kind": "research",
+      "format": "Fältexperiment",
+      "title": "När AI hjälpte i stunden men inte på provet",
+      "credit": "Hamsa Bastani m.fl.",
+      "publication": "PNAS · 2025",
+      "topics": [
+        "i-klassrummet",
+        "studiekompis",
+        "bedomning"
+      ],
+      "roles": [
+        "larare",
+        "skolledare"
+      ],
+      "descriptionAttribution": "Redaktionell källnotis",
+      "source": "https://doi.org/10.1073/pnas.2422633122",
+      "sourceLabel": "Läs studien i PNAS",
+      "status": "research",
+      "description": "I ett fältexperiment i gymnasiematematik i Turkiet löste elever fler uppgifter när de hade tillgång till AI. Gruppen med den öppna chattboten presterade senare sämre utan hjälp än kontrollgruppen. Det negativa utfallet syntes inte på samma sätt med en version som gav lärarutformade ledtrådar. Det säger inte att alla AI-stöd fungerar likadant eller att utfallet kan överföras direkt till svensk grundskola."
+    },
+    {
+      "id": "tutor-copilot",
+      "kind": "research",
+      "format": "Randomiserat fältexperiment · förhandspublicering",
+      "title": "När AI stöttar handledaren i stället för eleven",
+      "credit": "Rose E. Wang m.fl.",
+      "publication": "arXiv · version 3",
+      "topics": [
+        "i-klassrummet",
+        "studiekompis"
+      ],
+      "roles": [
+        "larare",
+        "skolledare"
+      ],
+      "descriptionAttribution": "Redaktionell källnotis",
+      "source": "https://arxiv.org/html/2410.03017v3",
+      "sourceLabel": "Läs studien på arXiv",
+      "status": "research",
+      "description": "Studien undersöker AI-stöd till mänskliga handledare, inte en chatbot som elever arbetar ensamma med. Det primära måttet är en kort självständig uppgift i slutet av handledningen. Det måttet ska inte likställas med varaktigt lärande; den separata analysen visade ingen säker skillnad på matematikmåttet vid läsårets slut i den här studien."
+    }
+  ]
+}
